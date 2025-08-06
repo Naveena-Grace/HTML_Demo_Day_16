@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            My First Web Page
+        </title>
+    </head>
+    <body>
+        <h1>Welcome to my website</h1>
+        <img src = "My_Image.jpeg" width = "200" height="200">
+        <p>I am Naveena Grace from Andhra Pradesh<br>
+        Learning Frontend From Great Learning<br>
+        Our faculty name is Parth Shukla</p>
+        <h2>Fronend Technologies</h2>
+        <ul>
+            <li>Html</li>
+            <li>Css</li>
+            <li>Javascript</li>
+            <li>Bootstrap</li>
+        </ul>
+        <p>Link : <a href="https://olympus.mygreatlearning.com/dashboard">My Great Learning Dashboard</a></p>
+
+    </body>
+</html>
